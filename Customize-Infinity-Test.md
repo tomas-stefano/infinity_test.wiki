@@ -67,7 +67,7 @@ just add following in the .infinity_test file:
  
     infinity_test do
        notifications :growl do
-          show_images :mode => :mario_bros # the directory name!!
+          show_images :mode => :mario_bros # the directory name!! If you want another direcotry(Your custom images) just add => show_images :mode => :my_dir_images
        end
     end
 
@@ -75,12 +75,12 @@ Then the infinity_test will show the sucess.png, failure.png and pending.png ima
 
 ##### Sucess
 
-[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/sucess.jpg]]
+[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/sucess.jpg]]
 
 ##### Pending
 
-[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/pending.jpg]]
+[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/pending.jpg]]
 
 ##### Failure
 
-[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/failure.jpg]]
+[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/failure.jpg]]
