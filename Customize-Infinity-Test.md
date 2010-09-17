@@ -6,6 +6,53 @@ Infinity Test provides some cool features and it's possible to setup notificatio
 You customize infinity test creating and setting a .infinity_test file your project root or home directory ( ./.infinity_test or ~/.infinity_test )
 When project configuration files exists, the project file will override user home configuration file.
 
+### Rubies (woot!)
+
+The Infinity uses the <b>Awesome</b> <a href="http://rvm.beginrescueend.com/" title='RVM'>RVM</a> to run.
+
+<b>Before anything install the RVM. See <a href="http://rvm.beginrescueend.com/rvm/install/">RVM Installation Instructions</a>.</b>
+
+To run with many rubies just add the following to your .infinity_test file:
+
+     infinity_test do
+        use :rubies => %w(1.8.7 ree 1.9.2 jruby)
+     end
+
+Then the infinity_test will run all the tests in 1.8.7, ree, 1.9.2 and jruby in <b>Test::Unit</b>.
+
+If you want to run in gemset you can do too :) :
+
+      infinity_test do
+         use :rubies => %w(1.8.7@past ree@for_the_win 1.9.2@my_precious jruby@yeah)
+      end
+
+Then the infinity_test will run all the tests in 1.8.7@past ree@for_the_win 1.9.2@my_precious jruby@yeah gemsets in <b>Test::Unit</b>.
+
+### Test::Unit
+
+Test Unit is the default test framework for Infinity Test.
+If you want setup nothing, the Infinity Test will use it.
+
+### Rspec
+
+If you want to use Rspec in just the <b>current</b> ruby just add the following to your .infinity_test file:
+
+      infinity_test do
+         use :test_framework => :rspec
+      end
+
+If you want to use Rspec just add the following to your .infinity_test file:
+
+      infinity_test do
+         use :test_framework => :rspec, :rubies => ['1.8.7', '1.9.2']
+      end
+
+Then the infinity_test will run all the specs in 1.8.7 and 1.9.2 in <b>Rspec</b>
+
+#### Note
+
+<b>Make sure that you have Rspec installed in all rubies that you want to use!</b>
+
 ### Notifications
 
 #### Growl
@@ -72,12 +119,7 @@ just add following in the .infinity_test file:
        end
     end
 
-<b>Note: </b> If you want another directory(Your custom images) just add:
-   
-    notifications :growl do    
-      show_images :mode => :my_dir_images
-    end
-
+To see all images that you can use see here: => [[http://github.com/tomas-stefano/infinity_test/tree/master/images]]
 Then the infinity_test will show the sucess.png, failure.png and pending.png images below:
 
 ##### Sucess
@@ -91,3 +133,21 @@ Then the infinity_test will show the sucess.png, failure.png and pending.png ima
 ##### Failure
 
 [[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/failure.jpg]]
+
+##### Note
+
+If you want another directory(Your custom images) just add:
+
+    infinity_test do   
+      notifications :growl do    
+        show_images :mode => :my_dir_images
+      end
+    end
+
+If you want setup by hand the images you can too. Just add the following:
+
+     infinity_test do   
+       notifications :growl do    
+         show_images :sucess => 'path/to/my/image/sucess.png', :failure => 'path/to/my/other/image/failure.png', :pending => 'another/pending.jpg'
+       end
+     end
