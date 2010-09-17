@@ -1,5 +1,4 @@
 
-
 Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework, cucumber and much more.
 
 .infinity_test File
@@ -19,10 +18,25 @@ To enable growl just add the following line to your .infinity_test file:
 
          # ˜/.infinity_test or  ./.infinity_test
         
-            infinity_test do
-               notifications :growl
-            end
+         infinity_test do
+            notifications :growl
+         end
 
+#### Lib-Notify
+
+If you are running on Linux and use the Gnome desktop, you need to have libnotify binaries installed and a program named notify-send in your PATH. For most Linux distributions this simply means that you should install the libnotify-bin package:
+
+     sudo apt-get install libnotify-bin
+
+After this just add the following to your .infinity_test file:
+
+       # ˜/.infinity_test or  ./.infinity_test
+        
+         infinity_test do
+            notifications :lib_notify
+         end
+
+ 
 
 
 
