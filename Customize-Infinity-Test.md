@@ -58,6 +58,7 @@ The default images that Infinity Test will show to you:
 #### Changing the images
 
 If you want to display a images in another folder just add the directory name in symbol.
+
 Example:
 
 I want to show images in the Mario Bros folder [[http://github.com/tomas-stefano/infinity_test/tree/master/images/mario_bros/]]
@@ -67,9 +68,15 @@ just add following in the .infinity_test file:
  
     infinity_test do
        notifications :growl do
-          show_images :mode => :mario_bros # the directory name!! If you want another direcotry(Your custom images) just add => show_images :mode => :my_dir_images
+          show_images :mode => :mario_bros 
        end
     end
+
+<b>Note: </b> If you want another directory(Your custom images) just add:
+   
+   notifications :growl do    
+    show_images :mode => :my_dir_images
+   end
 
 Then the infinity_test will show the sucess.png, failure.png and pending.png images below:
 
