@@ -1,0 +1,29 @@
+
+
+Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework, cucumber and much more.
+
+.infinity_test File
+------------------------
+
+You customize infinity test creating and setting a .infinity_test file your project root or home directory ( ./.infinity_test or ~/.infinity_test )
+When project configuration files exists, the project file will override user home configuration file.
+
+### Notifications
+
+#### Growl
+
+If you are developing on a <b>Mac</b>, Growl is a popular desktop notification for OS X.
+First Download the Growl <a href="http://growl.info/index.php" title='Growl'>http://growl.info/index.php</a> and install it. Then you must install the growlnotify.
+
+To enable growl just add the following line to your .infinity_test file:
+
+         # ˜/.infinity_test or  ./.infinity_test
+        
+            infinity_test do
+               notifications :growl
+            end
+
+
+
+
+
