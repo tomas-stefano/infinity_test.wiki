@@ -31,17 +31,17 @@ Then the infinity_test will run all the tests in 1.8.7@past ree@for_the_win 1.9.
 ### Test::Unit
 
 Test Unit is the default test framework for Infinity Test.
-If you want setup nothing, the Infinity Test will use it.
+If you setup nothing, the Infinity Test will use it.
 
 ### Rspec
 
-If you want to use Rspec in just the <b>current</b> ruby just add the following to your .infinity_test file:
+If you want to use Rspec in just the <b>current</b> ruby, just add the following to your .infinity_test file:
 
       infinity_test do
          use :test_framework => :rspec
       end
 
-If you want to use Rspec just add the following to your .infinity_test file:
+Or if you want to use Rspec with many rubies, just add the following to your .infinity_test file:
 
       infinity_test do
          use :test_framework => :rspec, :rubies => ['1.8.7', '1.9.2']
@@ -52,6 +52,22 @@ Then the infinity_test will run all the specs in 1.8.7 and 1.9.2 in <b>Rspec</b>
 #### Note
 
 <b>Make sure that you have Rspec installed in all rubies that you want to use!</b>
+
+### Cucumber
+
+If you want to use Cucumber in just the <b>current</b> ruby, just add the following to your .infinity_test file:
+
+      infinity_test do
+         use :cucumber => true
+      end
+
+Or if you want to use Rspec and Cucumber, just add the following to your .infinity_test file:
+
+      infinity_test do
+         use :test_framework => :rspec, :cucumber => true
+      end
+
+Then the infinity_test will run all the specs in <b>Rspec</b> and all the features in <b>Cucumber</b>.
 
 ### Notifications
 
@@ -148,6 +164,6 @@ If you want setup by hand the images you can too. Just add the following:
 
      infinity_test do   
        notifications :growl do    
-         show_images :sucess => 'path/to/my/image/sucess.png', :failure => 'path/to/my/other/image/failure.png', :pending => 'another/pending.jpg'
+         show_images :sucess => 'path/to/image/sucess.png', :failure => 'path/image/failure.png', :pending => 'another/pending.jpg'
        end
      end
