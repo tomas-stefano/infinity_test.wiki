@@ -1,1 +1,7 @@
-Welcome to the infinity_test wiki!
+
+
+
+       
+If you want customize the infinity test, please see:
+
+<b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Customize-Infinity-Test">Customize Infinity Test</a></b>
