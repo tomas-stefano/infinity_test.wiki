@@ -38,6 +38,12 @@ After this just add the following to your .infinity_test file:
 ### Images
 
 The Infinity Test provide some images to show after the test run. 
+
+The name conventions for the image files are:
+* sucess   (.png or .gif or .jpg ... etc)  when all the tests pass :)
+* pending  (.png or .gif or .jpg ... etc)  when have pending tests
+* failure   (.png or .gif or .jpg ... etc) when have failure/erros tests
+
 <b>All the images you can see here => <a href="http://github.com/tomas-stefano/infinity_test/tree/master/images/">IMAGES</a></b>
 
 The default images that Infinity Test will show to you:
@@ -46,8 +52,35 @@ The default images that Infinity Test will show to you:
 
 [[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/sucess.jpg]]
 
-### Failure
+#### Failure
 [[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/failure.gif]]
 
+#### Changing the images
 
+If you want to display a images in another folder just add the directory name in symbol.
+Example:
 
+I want to show images in the Mario Bros folder [[http://github.com/tomas-stefano/infinity_test/tree/master/images/mario_bros/]]
+just add following in the .infinity_test file:
+
+    # ˜/.infinity_test or  ./.infinity_test
+ 
+    infinity_test do
+       notifications :growl do
+          show_images :mode => :mario_bros # the directory name!!
+       end
+    end
+
+Then the infinity_test will show the sucess.png, failure.png and pending.png images below:
+
+##### Sucess
+
+[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/sucess.jpg]]
+
+##### Pending
+
+[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/pending.jpg]]
+
+##### Failure
+
+[[http://github.com/tomas-stefano/infinity_test/blob/master/images/mario_bros/failure.jpg]]
