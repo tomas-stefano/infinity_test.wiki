@@ -16,11 +16,11 @@ First Download the Growl <a href="http://growl.info/index.php" title='Growl'>htt
 
 To enable growl just add the following line to your .infinity_test file:
 
-         # ˜/.infinity_test or  ./.infinity_test
-        
-         infinity_test do
-            notifications :growl
-         end
+      # ˜/.infinity_test or  ./.infinity_test
+      
+      infinity_test do
+         notifications :growl
+      end
 
 #### Lib-Notify
 
@@ -32,11 +32,20 @@ After this just add the following to your .infinity_test file:
 
        # ˜/.infinity_test or  ./.infinity_test
         
-         infinity_test do
-            notifications :lib_notify
-         end
+       infinity_test do
+          notifications :lib_notify
+       end
 
- 
+### Images
+
+The Infinity Test provide some images to show after the test run. 
+<b>All the images you can see here => <a href="http://github.com/tomas-stefano/infinity_test/tree/master/images/">IMAGES</a></b>
+
+The default images that Infinity Test will show to you:
+
+#### Sucess
+
+
 
 
 
