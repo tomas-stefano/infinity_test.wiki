@@ -1,4 +1,3 @@
-
 Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework, cucumber and much more.
 
 .infinity_test File
@@ -45,8 +44,10 @@ The default images that Infinity Test will show to you:
 
 #### Sucess
 
+[[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/sucess.jpg]]
 
-
+### Failure
+[[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/failure.gif]]
 
 
 
