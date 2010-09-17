@@ -74,9 +74,9 @@ just add following in the .infinity_test file:
 
 <b>Note: </b> If you want another directory(Your custom images) just add:
    
-   notifications :growl do    
-    show_images :mode => :my_dir_images
-   end
+    notifications :growl do    
+      show_images :mode => :my_dir_images
+    end
 
 Then the infinity_test will show the sucess.png, failure.png and pending.png images below:
 
