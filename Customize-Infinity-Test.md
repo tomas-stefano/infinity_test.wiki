@@ -26,7 +26,19 @@ If you want to run in gemset you can do too :) :
          use :rubies => %w(1.8.7@past ree@for_the_win 1.9.2@my_precious jruby@yeah)
       end
 
-Then the infinity_test will run all the tests in 1.8.7@past ree@for_the_win 1.9.2@my_precious jruby@yeah gemsets in <b>Test::Unit</b>.
+Then the infinity_test will run all the tests in 1.8.7@past, ree@for_the_win, 1.9.2@my_precious, jruby@yeah gemsets in <b>Test::Unit</b>.
+
+If you want to set a gemset to all the rubies you can do too :) :
+
+      infinity_test do
+         use :rubies => %w(1.8.7 ree 1.9.2), :gemset => 'my_gem_set'
+      end
+
+Then the infinity_test will run all the tests in 1.8.7@my_gem_set, ree@my_gem_set, 1.9.2@my_gem_set with <b>Rspec</b>
+
+#### Note
+
+<b>Please make sure that you have all installed gems that you need in all the rubies that you want.</b>
 
 ### Test::Unit
 
@@ -51,7 +63,7 @@ Then the infinity_test will run all the specs in 1.8.7 and 1.9.2 in <b>Rspec</b>
 
 #### Note
 
-<b>Make sure that you have Rspec installed in all rubies that you want to use!</b>
+<b>Make sure that you have Rspec installed in all rubies that you want to use!</b> And the Infinity Test is compatible with Rspec 2.0.0 and Rspec 1.3.0.
 
 ### Notifications
 
