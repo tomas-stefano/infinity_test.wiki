@@ -4,6 +4,8 @@ Fun Driven Development :)
 --------------------------------------
 
 [[http://github.com/tomas-stefano/infinity_test/raw/master/buzz_images/buzz_lightyear_continencia.gif]]
+Photo taken in this <a href='http://www.clipartsegifs.com.br/cliparts_toy_story.php'>site</a>
+
 
 * Let's go!
 
