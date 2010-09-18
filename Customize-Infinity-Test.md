@@ -146,7 +146,8 @@ just add following in the .infinity_test file:
     end
 
 To see all images that you can use see here: => [[http://github.com/tomas-stefano/infinity_test/tree/master/images]]
-Then the infinity_test will show the sucess.png, failure.png and pending.png images below:
+
+Then the infinity_test will show the sucess.png, failure.png and pending.png images in the <a href="http://github.com/tomas-stefano/infinity_test/tree/master/images/mario_bros">mario_bros folder</a>. The images in mario_bros folder are:
 
 ##### Sucess
 
