@@ -205,3 +205,6 @@ The Infinity Test don't print the commands(Verbose Mode). To print the command y
          use :verbose => true
       end
 
+# That's it!  Feedback or Feature Request?
+
+### Talk to me in github, twitter -> @tomas_stefano , email ... I hope that you like! :)
