@@ -38,7 +38,7 @@ Then the infinity_test will run all the tests in 1.8.7@past, ree@for_the_win, 1.
 If you want to set a gemset to all the rubies you can do too :) :
 
       infinity_test do
-         use :rubies => %w(1.8.7 ree 1.9.2), :gemset => 'my_gem_set'
+         use :rubies => %w(1.8.7 ree 1.9.2), :gemset => 'my_gem_set', :test_framework => :rspec
       end
 
 Then the infinity_test will run all the tests in 1.8.7@my_gem_set, ree@my_gem_set, 1.9.2@my_gem_set with <b>Rspec</b>
