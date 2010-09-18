@@ -1,5 +1,12 @@
 Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework and much more.
 
+Fun Driven Development :)
+--------------------------------------
+
+[[http://github.com/tomas-stefano/infinity_test/raw/master/buzz_images/buzz_lightyear_continencia.gif]]
+
+* Let's go!
+
 .infinity_test File
 ------------------------
 
