@@ -99,9 +99,12 @@ After this just add the following to your .infinity_test file:
 The Infinity Test provide some images to show after the test run. 
 
 The name conventions for the image files are:
+
 * sucess   (.png or .gif or .jpg ... etc)  when all the tests pass :)
+
 * pending  (.png or .gif or .jpg ... etc)  when have pending tests
-* failure   (.png or .gif or .jpg ... etc) when have failure/erros tests
+
+* failure   (.png or .gif or .jpg ... etc) when have failure/errors tests
 
 <b>All the images you can see here => <a href="http://github.com/tomas-stefano/infinity_test/tree/master/images/">IMAGES</a></b>
 
