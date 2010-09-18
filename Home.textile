@@ -1,7 +1,11 @@
 
 
-
        
-If you want customize the infinity test, please see:
+See the pages to understand how to use infinity_test:
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Customize-Infinity-Test">Customize Infinity Test</a></b>
+
+<b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Supported-Rubies">Supported Rubies</a></b>
+
+<b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Run-Infinity-Test-Directly-in-the-shell">Run Infinity Test in the Shell</a></b>
+
