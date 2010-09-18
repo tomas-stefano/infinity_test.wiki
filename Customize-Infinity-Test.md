@@ -6,7 +6,7 @@ Infinity Test provides some cool features and it's possible to setup notificatio
 You customize infinity test creating and setting a .infinity_test file your project root or home directory ( ./.infinity_test or ~/.infinity_test )
 When project configuration files exists, the project file will override user home configuration file.
 
-### Rubies (woot!)
+### Rubies (w00t!)
 
 The Infinity uses the <b>Awesome</b> <a href="http://rvm.beginrescueend.com/" title='RVM'>RVM</a> to run.
 
