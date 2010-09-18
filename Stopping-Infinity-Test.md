@@ -1,7 +1,6 @@
-
 ## To Infinity and Beyond!
 
-[[http://github.com/tomas-stefano/infinity_test/raw/master/buzz_lightyear.jpg]]
+[[http://github.com/tomas-stefano/infinity_test/raw/master/buzz_images/buzz_lightyear.jpg]]
 
 Photo taken in <a href='http://www.sacredart-murals.co.uk/mural-gallery/toy-story-mural-shrek-monsters-inc.htm'>this site</a>
 
