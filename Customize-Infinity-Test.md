@@ -117,6 +117,8 @@ The name conventions for the image files are:
 
 <b>All the images you can see here => <a href="http://github.com/tomas-stefano/infinity_test/tree/master/images/">IMAGES</a></b>
 
+<b>To set the default images, you just only set the notifications framework and Infinity test show you this images AUTOMATIC.<b>
+
 The default images that Infinity Test will show to you:
 
 #### Sucess
