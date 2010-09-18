@@ -1,4 +1,4 @@
-Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework, cucumber and much more.
+Infinity Test provides some cool features and it's possible to setup notifications, rubies, test_framework and much more.
 
 .infinity_test File
 ------------------------
@@ -52,22 +52,6 @@ Then the infinity_test will run all the specs in 1.8.7 and 1.9.2 in <b>Rspec</b>
 #### Note
 
 <b>Make sure that you have Rspec installed in all rubies that you want to use!</b>
-
-### Cucumber
-
-If you want to use Cucumber in just the <b>current</b> ruby, just add the following to your .infinity_test file:
-
-      infinity_test do
-         use :cucumber => true
-      end
-
-Or if you want to use Rspec and Cucumber, just add the following to your .infinity_test file:
-
-      infinity_test do
-         use :test_framework => :rspec, :cucumber => true
-      end
-
-Then the infinity_test will run all the specs in <b>Rspec</b> and all the features in <b>Cucumber</b>.
 
 ### Notifications
 
@@ -152,13 +136,22 @@ Then the infinity_test will show the sucess.png, failure.png and pending.png ima
 
 ##### Note
 
-If you want another directory(Your custom images) just add:
+If you want another directory (Your custom images) just add:
 
     infinity_test do   
       notifications :growl do    
         show_images :mode => :my_dir_images
       end
     end
+
+Or:
+
+    infinity_test do   
+      notifications :growl do    
+        show_images :mode => 'path/to/my/images/dir/'
+      end
+    end
+
 
 If you want setup by hand the images you can too. Just add the following:
 
@@ -167,3 +160,33 @@ If you want setup by hand the images you can too. Just add the following:
          show_images :sucess => 'path/to/image/sucess.png', :failure => 'path/image/failure.png', :pending => 'another/pending.jpg'
        end
      end
+
+### Callbacks
+
+You can set callbacks in infinity_test.
+Supposed you want before the tests run, you want to clear the terminal.
+
+Simple :), add the following to your .infinity_test:
+
+     infinity_test do
+        before_run do
+          clear :terminal
+        end
+     end
+
+You can also set after callbacks too:
+
+     infinity_test do
+        after_run do
+          # some code ...
+        end
+      end
+
+### Verbose
+
+The Infinity Test don't print the commands(Verbose Mode). To print the command you want to set verbose mode!
+
+      infinity_test do
+         use :verbose => true
+      end
+
