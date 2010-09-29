@@ -220,6 +220,8 @@ After version <b>0.2.0</b>, you can do callbacks for each ruby:
         end
       end
 
+<b>Note</b>: The <b>environment</b> object is a instance of RVM::Environment. 
+For more information see the source code your ~/.rvm/lib directory.
 
 ### Verbose
 
