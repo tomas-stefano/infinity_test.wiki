@@ -210,6 +210,17 @@ You can also set after callbacks too:
         end
       end
 
+After version <b>0.2.0</b>, you can do callbacks for each ruby:
+
+
+     infinity_test do
+        before(:each_ruby) do |environment|
+            environment.system('rake compile') # will run rake compile in each ruby that you specified
+             ...
+        end
+      end
+
+
 ### Verbose
 
 The Infinity Test don't print the commands(Verbose Mode). To print the command you want to set verbose mode!
