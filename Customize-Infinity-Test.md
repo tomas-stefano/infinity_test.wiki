@@ -216,12 +216,15 @@ After version <b>0.2.0</b>, you can do callbacks for each ruby:
      infinity_test do
         before(:each_ruby) do |environment|
             environment.system('rake compile') # will run rake compile in each ruby that you specified
-             ...
+             ... some other code
+        end
+        after(:each_ruby) do |environment|
+           ... some other code
         end
       end
 
-<b>Note</b>: The <b>environment</b> object is a instance of RVM::Environment. 
-For more information see the source code your ~/.rvm/lib directory.
+<b>Note</b>: The <b>environment</b> object is a instance of RVM::Environment. The Infinity uses RVM Ruby API.
+For more information see the source code your <b>~/.rvm/lib</b> directory.
 
 ### Verbose
 
