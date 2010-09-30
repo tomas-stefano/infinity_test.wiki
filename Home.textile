@@ -1,7 +1,6 @@
 
-
        
-See the pages to understand how to use infinity_test:
+See the pages to understand how to use infinity_test here:
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Customize-Infinity-Test">Customize Infinity Test</a></b>
 
