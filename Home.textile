@@ -5,7 +5,7 @@ See the pages to understand how to use infinity_test here:
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Supported-Rubies">Supported Rubies</a></b>
 
-<b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Run-Infinity-Test-in-the-shelll">Run Infinity Test in the Shell</a></b>
+<b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Run-Infinity-Test-in-the-shell">Run Infinity Test in the Shell</a></b>
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Stopping-Infinity-Test">Stopping Infinity Test</a></b>
 
