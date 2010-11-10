@@ -5,6 +5,8 @@ See the pages to understand how to use infinity_test here:
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Supported-Rubies">Supported Rubies</a></b>
 
+<b><a href="https://github.com/tomas-stefano/infinity_test/wiki/RSpec-2-and-RSpec-1">RSpec 2 and RSpec 1</a></b>
+
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Run-Infinity-Test-in-the-shell">Run Infinity Test in the Shell</a></b>
 
 <b><a href="http://github.com/tomas-stefano/infinity_test/wiki/Stopping-Infinity-Test">Stopping Infinity Test</a></b>
