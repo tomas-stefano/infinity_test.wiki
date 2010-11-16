@@ -87,6 +87,22 @@ If you want run with Bacon just add :test_framework => :bacon to .infinity_test 
        use :test_framework => :bacon
      end
 
+### Rails
+
+InfinityTest support Rails now:
+
+     infinity_test --rails
+
+Or in the .infinity_test file:
+
+      infinity_test do
+        use :test_framework => :rails
+      end
+
+### Rubygems
+
+The default Application is Rubygems. If you setup nothing InfinityTest will use it.
+
 ### Notifications
 
 #### Growl
