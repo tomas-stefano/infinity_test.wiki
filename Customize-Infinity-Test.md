@@ -96,7 +96,7 @@ InfinityTest support Rails now:
 Or in the .infinity_test file:
 
       infinity_test do
-        use :test_framework => :rails
+        use :app_framework => :rails
       end
 
 ### Rubygems
