@@ -83,9 +83,9 @@ InfinityTest support Bacon too - for more information see - http://github.com/ch
 
 If you want run with Bacon just add :test_framework => :bacon to .infinity_test file:
 
-   infinity_test do
-      use :test_framework => :bacon
-   end
+     infinity_test do
+       use :test_framework => :bacon
+     end
 
 ### Notifications
 
@@ -238,7 +238,7 @@ After version <b>0.2.0</b>, you can do callbacks for each ruby:
 <b>Note</b>: The <b>environment</b> object is a instance of RVM::Environment. The Infinity uses RVM Ruby API.
 For more information see the source code your <b>~/.rvm/lib</b> directory.
 
-## Add your own patterns to infinity_test watch and run
+## Add your own patterns to InfinityTest watch and run!! =]
 
 This example tell to InfinityTest <b>run all the tests when ruby_file.rb is changed</b>
 This basic DSL you will put in the <b>infinity_test file</b>:
@@ -280,6 +280,8 @@ You can pass an array of dirs too (w00t!!):
           run :all => :tests, :in_dir => [:controllers, :models]
         end
       end
+
+Need to support other type that InfinityTest won't do it? Talk to me and let me know that I'll hear you.
 
 ## Bundler
 
