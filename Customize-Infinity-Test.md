@@ -299,6 +299,18 @@ You can pass an array of dirs too (w00t!!):
 
 Need to support other type that InfinityTest won't do it? Talk to me and let me know that I'll hear you.
 
+## C Ruby Extensions
+
+If you want use with ruby extension you can do with the #heuristics method:
+
+     heuristics do
+       add('^ext/*/(*.)\.c') do |file|
+          run :all => :tests
+       end
+     end
+
+An real example you can see here: <a href="https://github.com/tomas-stefano/relation/blob/master/wrappers/ruby/.infinity_test">https://github.com/tomas-stefano/relation/blob/master/wrappers/ruby/.infinity_test</a>
+
 ## Bundler
 
 The InfinityTest try to discover If the user have a Gemfile in the project root and
