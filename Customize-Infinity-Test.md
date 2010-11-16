@@ -75,6 +75,18 @@ Then the infinity_test will run all the specs in 1.8.7 and 1.9.2 in <b>Rspec</b>
 
 <b>Make sure that you have Rspec installed in all rubies that you want to use!</b> And the Infinity Test is compatible with Rspec 2.0.0 and Rspec 1.3.0.
 
+### Bacon
+
+InfinityTest support Bacon too - for more information see - http://github.com/chneukirchen/bacon
+
+     infinity_test --bacon --rubies=1.9.2,ree
+
+If you want run with Bacon just add :test_framework => :bacon to .infinity_test file:
+
+   infinity_test do
+      use :test_framework => :bacon
+   end
+
 ### Notifications
 
 #### Growl
@@ -226,6 +238,62 @@ After version <b>0.2.0</b>, you can do callbacks for each ruby:
 <b>Note</b>: The <b>environment</b> object is a instance of RVM::Environment. The Infinity uses RVM Ruby API.
 For more information see the source code your <b>~/.rvm/lib</b> directory.
 
+## Add your own patterns to infinity_test watch and run
+
+This example tell to InfinityTest <b>run all the tests when ruby_file.rb is changed</b>
+This basic DSL you will put in the <b>infinity_test file</b>:
+
+      heuristics do
+        add('^my_dir/ruby_file.rb') do |file|
+          run :all => :tests
+        end
+      end
+
+If you want run only the similar test file you can do too:
+
+      heuristics do
+        add('some_file.rb') do |file|
+          run :test_for => file
+        end
+      end
+
+If you want run only the similar test in some dir, you can do too:
+
+      heuristics do
+        add('some_file.rb') do |file|
+          run :test_for => file, :in_dir => :models
+        end
+      end
+
+If you want run all tests in a particular dir, you can do too:
+
+      heuristics do
+        add('some_file.rb') do |file|
+          run :all => :tests, :in_dir => :controllers
+        end
+      end
+
+You can pass an array of dirs too (w00t!!):
+
+      heuristics do
+        add('some_file.rb') do |file|
+          run :all => :tests, :in_dir => [:controllers, :models]
+        end
+      end
+
+## Bundler
+
+The InfinityTest try to discover If the user have a Gemfile in the project root and
+if Gemfile exists InfinityTest will run with "bundle exec #{command}" else will run "command" normally.
+
+Obs.: <b>In any case, you don't want this "magic" just run infinity_test with --skip-bundler flag.
+Or write this in .infinity_test file:</b>
+
+      # ~/.infinity_test or ./.infinity_test
+         infinity_test do
+            skip_bundler!
+         end
+
 ### Verbose
 
 The Infinity Test don't print the commands(Verbose Mode). To print the command you want to set verbose mode!
@@ -233,6 +301,21 @@ The Infinity Test don't print the commands(Verbose Mode). To print the command y
       infinity_test do
          use :verbose => true
       end
+
+### Replace the InfinityTest patterns =\
+
+- Possible to setup the lib pattern, test pattern.
+
+      # ~/.infinity_test or ./.infinity_test
+         infinity_test do
+          replace_patterns  do |application|
+             application.test_framework.test_directory_pattern = "^my_unusual_spec_directory/unit/(.*)_spec.rb"
+             application.test_framework.test_pattern           = "my_unusual_spec_directory/unit/*_spec.rb"
+             application.library_directory_pattern             = '^my_unusual_lib_directory/*/(.*).rb'
+           end
+         end
+
+OBS.: <b>The #before_env methods is an alias to #replace_patterns method</b>
 
 # That's it!  Feedback or Feature Request?
 
