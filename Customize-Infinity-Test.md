@@ -150,12 +150,17 @@ The name conventions for the image files are:
 
 The default images that Infinity Test will show to you:
 
-#### Sucess
+### Pending
 
-[[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/sucess.jpg]]
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/pending.jpg]]
 
 #### Failure
-[[http://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/failure.gif]]
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/failure.gif]]
+
+
+#### Success
+
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/simpson/sucess.jpg]]
 
 #### Changing the images
 
@@ -180,15 +185,15 @@ Then the infinity_test will show the sucess.png, failure.png and pending.png ima
 
 ##### Sucess
 
-[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/sucess.jpg]]
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/sucess.jpg]]
 
 ##### Pending
 
-[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/pending.jpg]]
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/pending.jpg]]
 
 ##### Failure
 
-[[http://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/failure.jpg]]
+[[https://github.com/tomas-stefano/infinity_test/raw/master/images/mario_bros/failure.jpg]]
 
 ##### Note
 
