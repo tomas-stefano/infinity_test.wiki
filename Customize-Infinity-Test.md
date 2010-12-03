@@ -314,7 +314,7 @@ If you want use with ruby extension you can do with the #heuristics method:
        end
      end
 
-An real example you can see here: <a href="https://github.com/tomas-stefano/relation/blob/master/wrappers/ruby/.infinity_test">https://github.com/tomas-stefano/relation/blob/master/wrappers/ruby/.infinity_test</a>
+An real example you can see here: <a href="https://github.com/tomas-stefano/relation/blob/master/ruby_wrapper/.infinity_testt">https://github.com/tomas-stefano/relation/blob/master/ruby_wrapper/.infinity_test</a>
 
 ## Bundler
 
