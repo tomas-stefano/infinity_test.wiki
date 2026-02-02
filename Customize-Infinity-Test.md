@@ -1,6 +1,5 @@
                                                                                                                                                 
-  # Customize Infinity Test                                                                                                                      
-                                                                                                                                                 
+                                                                                                                                                
   Infinity Test provides cool features including notifications, multi-Ruby testing, test framework configuration and more.                       
                                                                                                                                                  
   ## Fun Driven Development :)                                                                                                                                           
