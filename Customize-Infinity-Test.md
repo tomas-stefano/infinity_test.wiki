@@ -62,51 +62,51 @@
   ### RSpec                                                                                                                                          
                                                                                                                                                  
   RSpec is auto-detected when spec/ directory exists.                                                                                            
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.test_framework = :rspec                                                                                                               
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   With multiple rubies:                                                                                                                          
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.test_framework = :rspec                                                                                                               
     config.strategy       = :rvm                                                                                                                 
     config.rubies         = ['3.1.0', '3.2.0']                                                                                                   
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ## Application Frameworks                                                                                                                         
                                                                                                                                                  
   ### Rails                                                                                                                                          
                                                                                                                                                  
   Auto-detected when config/environment.rb exists.                                                                                               
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.framework = :rails                                                                                                                    
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ### Rubygems (Default)                                                                                                                             
                                                                                                                                                  
   Used for gem development and simple Ruby projects.                                                                                             
-                                                                                                                                                 
+```                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.framework = :rubygems                                                                                                                 
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ## Notifications                                                                                                                                  
                                                                                                                                                  
   ### macOS                                                                                                                                          
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.notifications = :terminal_notifier  # or :osascript                                                                                   
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ### Linux                                                                                                                                          
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.notifications = :notify_send  # or :dunstify                                                                                          
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ## Image Themes                                                                                                                                   
                                                                                                                                                  
   Infinity Test includes fun image themes for notifications.                                                                                     
@@ -129,28 +129,36 @@
   ├────────────────┼────────────────────────┤                                                                                                    
   │ rubies         │ Ruby gemstones         │                                                                                                    
   └────────────────┴────────────────────────┘                                                                                                    
-  Setting a Theme                                                                                                                                
-                                                                                                                                                 
+
+  ## Setting a Theme for notifications
+
+You can check the themes in [/images](https://github.com/tomas-stefano/infinity_test/tree/main/images) folder of the repo.
+
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.notifications = :terminal_notifier                                                                                                    
     config.mode          = :mario_bros                                                                                                           
   end                                                                                                                                            
+```
                                                                                                                                                  
   Custom Images                                                                                                                                  
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.success_image = '/path/to/success.png'                                                                                                
     config.failure_image = '/path/to/failure.png'                                                                                                
     config.pending_image = '/path/to/pending.png'                                                                                                
-  end                                                                                                                                            
+  end  
+```                                                                                                                                          
                                                                                                                                                  
   Callbacks                                                                                                                                      
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   # Clear terminal before tests                                                                                                                  
   InfinityTest::Core::Base.before(:all) do                                                                                                       
     InfinityTest::Core::Base.clear_terminal                                                                                                      
   end                                                                                                                                            
-                                                                                                                                                 
+```
+
+```ruby                                                                                                                                                 
   # Run after all tests                                                                                                                          
   InfinityTest::Core::Base.after(:all) do                                                                                                        
     system('say "Tests finished"')                                                                                                               
@@ -165,25 +173,27 @@
   InfinityTest::Core::Base.after(:each_ruby) do |environment|                                                                                    
     puts "Finished Ruby #{environment[:ruby_version]}"                                                                                           
   end                                                                                                                                            
+```
                                                                                                                                                  
-  Bundler                                                                                                                                        
+  ## Bundler                                                                                                                                        
                                                                                                                                                  
   Infinity Test auto-detects Gemfile and uses bundle exec. To disable:                                                                           
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.bundler = false                                                                                                                       
   end                                                                                                                                            
+```
                                                                                                                                                  
   Or use the --no-bundler flag.                                                                                                                  
                                                                                                                                                  
   Verbose Mode                                                                                                                                   
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.verbose = true                                                                                                                        
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   Command Line Examples                                                                                                                          
-                                                                                                                                                 
+```sh                                                                                                                                                 
   # Run with RSpec                                                                                                                               
   infinity_test --test rspec                                                                                                                     
                                                                                                                                                  
@@ -201,11 +211,11 @@
                                                                                                                                                  
   # Use Mario Bros theme                                                                                                                         
   infinity_test --mode mario_bros                                                                                                                
-                                                                                                                                                 
+```                                                                                                                                                 
   Complete Example                                                                                                                               
                                                                                                                                                  
   # INFINITY_TEST                                                                                                                                
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.strategy       = :rvm                                                                                                                 
     config.rubies         = ['3.1.0', '3.2.0', '3.3.0']                                                                                          
@@ -220,6 +230,7 @@
   InfinityTest::Core::Base.before(:all) do                                                                                                       
     InfinityTest::Core::Base.clear_terminal                                                                                                      
   end                                                                                                                                            
+```
                                                                                                                                                  
   ---                                                                                                                                            
   Feedback or Feature Request?                                                                                                                   
