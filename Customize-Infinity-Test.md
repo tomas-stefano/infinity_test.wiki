@@ -88,7 +88,7 @@
   ### Rubygems (Default)                                                                                                                             
                                                                                                                                                  
   Used for gem development and simple Ruby projects.                                                                                             
-```                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.framework = :rubygems                                                                                                                 
   end                                                                                                                                            
@@ -111,7 +111,8 @@
                                                                                                                                                  
   Infinity Test includes fun image themes for notifications.                                                                                     
                                                                                                                                                  
-  Available Themes                                                                                                                               
+  Available Themes   
+```                                                                                                                            
   ┌────────────────┬────────────────────────┐                                                                                                    
   │     Theme      │      Description       │                                                                                                    
   ├────────────────┼────────────────────────┤                                                                                                    
@@ -129,7 +130,7 @@
   ├────────────────┼────────────────────────┤                                                                                                    
   │ rubies         │ Ruby gemstones         │                                                                                                    
   └────────────────┴────────────────────────┘                                                                                                    
-
+```
   ## Setting a Theme for notifications
 
 You can check the themes in [/images](https://github.com/tomas-stefano/infinity_test/tree/main/images) folder of the repo.
