@@ -23,26 +23,29 @@
   Infinity Test supports RVM and RbEnv for testing across multiple Ruby versions.                                                                
                                                                                                                                                  
   ### RVM                                                                                                                                            
-                                                                                                                                                 
+```ruby
   InfinityTest.setup do |config|                                                                                                                 
     config.strategy = :rvm                                                                                                                       
     config.rubies   = ['3.1.0', '3.2.0', '3.3.0']                                                                                                
-  end                                                                                                                                            
+  end  
+```                                                                                                                                          
                                                                                                                                                  
   With gemset:                                                                                                                                   
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.strategy = :rvm                                                                                                                       
     config.rubies   = ['3.1.0', '3.2.0', '3.3.0']                                                                                                
     config.gemset   = 'my_project'                                                                                                               
   end                                                                                                                                            
+```
                                                                                                                                                  
   ### RbEnv                                                                                                                                          
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.strategy = :rbenv                                                                                                                     
     config.rubies   = ['3.1.0', '3.2.0', '3.3.0']                                                                                                
   end                                                                                                                                            
+```
                                                                                                                                                  
   Note: Make sure all required gems are installed in each Ruby version you want to test.                                                         
                                                                                                                                                  
@@ -51,11 +54,11 @@
   ### Test::Unit / Minitest                                                                                                                          
                                                                                                                                                  
   Test::Unit is auto-detected when test/ directory exists.                                                                                       
-                                                                                                                                                 
+```ruby                                                                                                                                                 
   InfinityTest.setup do |config|                                                                                                                 
     config.test_framework = :test_unit                                                                                                           
   end                                                                                                                                            
-                                                                                                                                                 
+```                                                                                                                                                 
   ### RSpec                                                                                                                                          
                                                                                                                                                  
   RSpec is auto-detected when spec/ directory exists.                                                                                            
